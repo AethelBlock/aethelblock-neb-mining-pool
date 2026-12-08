@@ -52,3 +52,10 @@ AethelBlock is an independent pool operator and is not the NEB core development 
 NEB, NEXC, GAEL, PRL, QTC (Quantus), ETC, BTC, XMR, BEAM, RVN, XNA, ERG, ZANO, AE and ALPH.
 
 Browse current pools: https://aethelblock.com/?lang=en
+
+
+## NEB worker monitoring guide
+
+[Read the NEB monitoring guide](NEB_MONITORING.md) for a first-worker checklist, public API field definitions, freshness checks and reward-status interpretation.
+
+Nember (NEMB) is also available alongside the coins listed above. Browse all current coin pages at https://aethelblock.com/.
